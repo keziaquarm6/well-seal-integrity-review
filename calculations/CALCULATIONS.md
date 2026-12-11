@@ -27,11 +27,14 @@ Q = (pi * D * h^3 * dP) / (12 * mu * L)
 
 | Gap h (micrometres) | Flow (litres per day) | Equivalent permeability (darcy) | Multiple of sound-cement flow |
 | --- | --- | --- | --- |
-| 5 | 0.025 | 2.1 | 42 |
-| 25 | 3.1 | 53 | 5,200 |
-| 50 | 25 | 211 | 41,500 |
-| 100 | 201 | 844 | 332,000 |
-| 300 | 5,435 | 7,600 | 8,980,000 |
+| 5 | 0.025 | 2.1 | 49 |
+| 6.8 | 0.063 | 3.9 | 124 |
+| 20 | 1.6 | 34 | 3,160 |
+| 50 | 25 | 211 | 49,400 |
+| 100 | 201 | 844 | 395,000 |
+| 300 | 5,419 | 7,600 | 10.7 million |
+
+The "multiple of sound-cement flow" compares each gap with the flow through the whole sound cement sheath in section 2 (about 0.0005 litres per day). The 6.8 micrometre row is the measured, undamaged cement-casing interface.
 
 **What it shows.** Flow goes with the **cube** of the gap. A tenfold wider gap (5 to 50 micrometres) gives a thousandfold more flow. A gap too thin to see can still pass litres per day.
 
@@ -40,16 +43,16 @@ Q = (pi * D * h^3 * dP) / (12 * mu * L)
 **Model.** Flow through the cement matrix along the sheath follows Darcy's law:
 
 ```
-Q_m = (k * A * dP) / (mu * L),   A = pi * D * t
+Q_m = (k * A * dP) / (mu * L),   A = (pi / 4) * (D_hole^2 - D^2)
 ```
 
 - `k` matrix permeability (m^2)
-- `A` cross-sectional area of the cement sheath (m^2), approximated as `pi * D * t`
-- `t` sheath thickness (m)
+- `A` cross-sectional area of the cement sheath between the casing and the hole (m^2)
+- `D_hole` hole diameter (m)
 
 **Inputs.** k = 1e-17 m^2 (measured intact Class G cement matrix, 1.3e-17 m^2 in one sample), sheath area A = pi/4 (0.2159^2 - 0.1778^2) = 0.01178 m^2. Other inputs as in section 1. Result: the whole sound sheath passes about 0.0005 L/day; the equal-flow gap is 1.36 um.
 
-**Result.** The whole sound sheath passes about **0.0006 litres per day**. A 5 micrometre gap leaks about 42 times more, and a 50 micrometre gap about 41,500 times more. Setting the two flows equal gives a gap of only **1.4 micrometres**.
+**Result.** The whole sound sheath passes about **0.0005 litres per day**. A 6.8 micrometre gap (the measured undamaged interface) leaks about 120 times more, a 5 micrometre gap about 49 times more, and a 50 micrometre gap about 49,000 times more. Setting the two flows equal gives a gap of only **1.4 micrometres**.
 
 **What it shows.** A cement core with very low permeability tells you little about whether a well leaks, because the flow follows the interface and not the bulk cement.
 
