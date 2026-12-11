@@ -96,4 +96,4 @@ dP * (pi * D^2 / 4) = tau * (pi * D * L)   ->   L = (dP * D) / (4 * tau)
 - Water viscosity at 20 C: https://srd.nist.gov/jpcrdreprint/1.555581.pdf
 - Gap range up to 300 um: https://arxiv.org/pdf/2303.11043
 
-Read each source and confirm the values before citing them.
+The input values above were taken from these sources' abstracts and excerpts. They have not been checked against the full texts.
