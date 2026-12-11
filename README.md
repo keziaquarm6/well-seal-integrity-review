@@ -21,7 +21,7 @@ Wells are a stack of seals: casing, cement, plugs and valves. This review asks h
 
 | Path | What it holds |
 | --- | --- |
-| `seal_integrity_review.pdf` / `.md` | The full review (add the exported file here) |
+| `seal_integrity_review.pdf` | The full review (PDF) |
 | `calculations/CALCULATIONS.md` | Each equation, its derivation, assumptions and results explained |
 | `calculations/seal_calcs.py` | Python script that reproduces every number and figure |
 | `data/` | Result tables as CSV |
